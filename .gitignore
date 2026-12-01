@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.agy-rewrite.*
+trash/
+.secrets/
